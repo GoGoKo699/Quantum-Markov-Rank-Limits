@@ -348,26 +348,26 @@ Distinguish this controlled movement of buffer strips from an unsupported monoto
 
 **Source pointers.** Wilde §§4.1 (p. 102), 11.1 (p. 301), 11.10 (p. 339). Project: [nearly pure modes](../science/interpretation.md#qualitative-faithfulness-and-nearly-pure-modes) and [finite-temperature comparison](../science/interpretation.md#a-finite-temperature-comparison-in-the-same-model).
 
-### M29. The precise boundary of the contribution
+### M29. The positive-margin CMI bound
 
-**Central question.** Which stability hypothesis is ruled out, and which nearby hypotheses remain distinct?
+**Central question.** How can a one-particle occupation margin control CMI between distant endpoint regions?
 
-**Understanding target.** Separate qualitative local faithfulness from product structure and uniform spectral conditions. Distinguish the pure fermionic input from the mixed spin input, fine-tuned noise from generic noise, and conditional-information divergence from a general phase-transition or irreversibility claim. Identify the scalar asymptotic and auxiliary embedding as inherited ingredients.
+**Understanding target.** Use the binary-entropy integral and complementary minors to isolate a normalized endpoint block of a compressed resolvent. Explain why exponential conjugation changes its Hermitian part only at second order in the decay rate. Deduce exponential CMI with a prefactor independent of buffer size, and identify the Gaussian channels that preserve the margin of the finite-temperature SSH input.
 
-**Dependencies and story role.** M09, M23, M25, M27, M28. This places the combined result among the actual neighboring statements.
+**Dependencies and story role.** M06, M07, M09, M12, M19, M28. This supplies the quantitative stability statement complementing the local-rank counterexample.
 
-**Conceptual connection.** The counterexample has force because its assumptions are explicit. Comparing assumptions, mechanisms and limiting procedures prevents stronger conclusions than the proof supports.
+**Conceptual connection.** CMI is a balanced entropy combination. Removing contributions common to the four entropies turns a many-body estimate into a spatial estimate between small one-particle blocks.
 
-**Source pointers.** Wilde §§4.3 (p. 117), 11.7 (p. 318), 12.1 (p. 347). Project: [consequences for stability](../science/interpretation.md#consequence-for-stability-statements) and [coefficient audit and scope](../science/instability-theorem.md#7-coefficient-audit-and-scope). Primary comparisons: [the reference catalogue](../references/README.md#comparison-at-the-level-of-assumptions).
+**Source pointers.** Wilde §§4.4 (p. 129), 11.1 (p. 301), 11.7 (p. 318). Project: [covariance-margin theorem](../science/occupation-margin.md#the-covariance-margin-theorem) and [local Gaussian noise](../science/occupation-margin.md#what-local-gaussian-noise-preserves).
 
-### M30. Final synthesis: a local-rank condition cannot control the tail
+### M30. Final synthesis through the exact cutoff
 
-**Central question.** How do the local construction, spectral mechanism and global information estimates form one scientific result?
+**Central question.** How does the sharp margin dependence connect the algebraic and exponential regimes?
 
-**Understanding target.** Give a connected account from the gapped faithful input and compatible weak local noise to the retained dark-mode entropy singularity, the rigorous CMI transfer and the fully shielded inverse-square tail. Integrate the spin and continuous-time realizations with their distinct state, locality and normalization conventions, and state the resulting limitation of qualitative local rank.
+**Understanding target.** Reconstruct the bond preparation and the two-root determinant recurrence of the local comparison chain. Account for the five-block entropy combination, the inverse-square coefficient at zero margin, and the exponential rate at fixed positive margin. Explain how their joint limit fixes the optimal order of the decay length. Relate the cutoff to the dressed fermionic instability, the mixed spin realization and the continuous-time companion, keeping their assumptions and length conventions distinct.
 
-**Dependencies and story role.** M14, M23, M25, M27, M28, M29. This integrates the narrative phase and the project as a whole.
+**Dependencies and story role.** M14, M23, M25, M27, M28, M29. This synthesizes the instability, the positive-margin theorem and the example that attains its length scaling.
 
-**Conceptual connection.** The result separates local measurement support from the uniform spectral control needed to constrain long-distance conditional information. The proof combines exact model identities with locality and entropy inequalities.
+**Conceptual connection.** Faithfulness controls the support of each finite reduction. A uniform margin supplies quantitative control of the entropy, and the exact example shows what happens as that control is lost.
 
-**Source pointers.** Wilde §§11.1 (p. 301), 11.7 (p. 318), 11.9 (p. 327), 12.1 (p. 347). Canonical synthesis: [scientific account](../science/README.md), [central theorem](../science/instability-theorem.md#2-central-theorem), [spin realization](../science/spin-realization.md), [continuous-time companion](../science/continuous-time.md), and [interpretation](../science/interpretation.md).
+**Source pointers.** Wilde §§11.1 (p. 301), 11.7 (p. 318), 11.9 (p. 327). Project: [exact cutoff](../science/occupation-margin.md#an-exact-cutoff-in-a-locally-preparable-family), [central theorem](../science/instability-theorem.md#2-central-theorem), [spin realization](../science/spin-realization.md), and [continuous-time companion](../science/continuous-time.md). Primary comparisons: [reference catalogue](../references/README.md#comparison-at-the-level-of-assumptions).

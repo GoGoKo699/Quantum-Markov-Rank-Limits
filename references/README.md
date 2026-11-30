@@ -1,12 +1,15 @@
 # Sources and related results
 
-This project studies whether full rank of every finite reduced density matrix is sufficient to stabilize finite Markov length under weak local noise. The scalar instability mechanism is established prior work. The construction here preserves that mechanism while removing every exact local rank deficiency and retaining strictly local, fixed-depth noise.
+This project studies whether full rank of every finite reduced density matrix is sufficient to stabilize finite Markov length under weak local noise. The scalar instability mechanism is established prior work. The construction here preserves that mechanism while removing every exact local rank deficiency and retaining strictly local, fixed-depth noise. A complementary theorem proves exponential decay under a uniform Gaussian occupation margin and gives the sharp dependence of its length on that margin.
 
 ## Comparison at the level of assumptions
 
 | Source | Established ingredient or setting | Relation to this project |
 |---|---|---|
 | [NL](#nl) | Weak two-layer unital Gaussian noise produces algebraic CMI from a product state; the extension uses at least one rank-deficient finite reduction | Supplies the circuit and scalar entropy asymptotic. The present correlated input has every finite reduction full rank, addressing the possibility left open in its Discussion |
+| [Negari et al.](#negari-gaussian) | Exponential mutual-information clustering gives an inverse-distance CMI bound for spatial Gaussian states with fixed endpoint shapes | The additional occupation margin yields exponential decay with a buffer-independent endpoint prefactor and sharp margin dependence |
+| [Yang](#yang) | Exponential CMI for finite-range quantum Gibbs interactions at fixed positive temperature, and stretched-exponential bounds for exponentially decaying interactions | The present bound concerns a local Gaussian covariance, including outputs of Gaussian noise, with an explicit dependence on its occupation margin |
+| [Demko, Moss and Smith](#demko) | Sharp inverse decay controlled by the spectral condition number of positive band matrices | Supplies a classical locality precedent. The present argument controls the entropy combination via compressed resolvents |
 | [NZH](#nzh) | Infinitesimal local Lindbladian instability, rapidly relaxing steady-state examples, and an auxiliary-fermion spin construction | Supplies a related instability and the auxiliary lifting method. Here the central channel has fixed finite depth and the input is locally faithful |
 | [Yi et al.](#yi) | Decay properties of MI and CMI under almost-local evolution and local reversibility | Supplies locality and fermionic entropy machinery. Exponential initial decay here uses the explicitly exponential tail of the dressing, not the general superpolynomial headline theorem |
 | [Chen–Grover](#cg) | Detailed-balance-breaking perturbations of Langevin steady states and cutoff-suppressed CMI tails | Addresses a related issue for phase diagnostics in a different dynamical setting; it does not supply this finite-depth construction |
@@ -23,7 +26,25 @@ David C. Newsom and Michael Levin, **An Instability of the Quantum Markov Length
 
 The model uses its Eqs. (4)–(6). The scalar vacuum covariance and quadratic occupation-band edge are in Eqs. (9)–(13). Equation (15), with the rigorous derivation culminating in Appendix E.1, Eq. (132), supplies the interval-entropy correction. Appendix G gives alternative channel representations; Appendix H, especially Eqs. (169) and (174), supplies the scalar Lindblad companion and its entropy coefficient. Its Discussion explicitly identifies initial states with all finite reductions full rank as an unresolved possibility.
 
-Our contributions are the covariance-compatible orbital dressing, the no-compact-band-vector proof of local faithfulness, and the resulting instability theorem with that input. The scalar dark-mode mechanism and $`\zeta(3)`$ coefficient are attributed to NL.
+The fine-tuning discussion and Appendices E.3 and F also show exponential decay when a detuning or a finite-temperature product input lifts the scalar occupation-band zero. The new positive-margin result treats general local Gaussian covariances, quantifies the resolvent length, and gives an exact cutoff in a contrasting tridiagonal family. The instability contributions are the covariance-compatible orbital dressing, no-compact-band-vector proof of local faithfulness, and resulting theorem with that input. The scalar dark-mode mechanism and $`\zeta(3)`$ coefficient are attributed to NL.
+
+## Negari Gaussian
+
+Amir-Reza Negari, Farzin Salek, Zoltán Zimborás, Aram Harrow, Patrick Hayden and Jens Eisert, **Approximation theorems for fermionic Gaussian states**, [arXiv:2610.01860v1](https://arxiv.org/abs/2610.01860v1), 1 October 2026.
+
+Theorem V.9 gives inverse-distance CMI decay under exponential mutual-information clustering for fixed endpoint shapes, uniformly in the buffer. Its proof organizes powers of compressed one-particle operators, and the discussion asks which extra assumptions improve the rate. The [occupation-margin theorem](../science/occupation-margin.md) assumes a uniform spectral margin and uses a log-determinant integral to obtain exponential decay.
+
+## Yang
+
+Tai Hsuan Yang, **Improved estimate of local Markovianity for quantum Gibbs states**, [arXiv:2609.38007v2](https://arxiv.org/abs/2609.38007v2), 5 October 2026.
+
+The Gibbs-state bounds treat general interactions, with exponential decay for bounded-degree finite-range interactions and stretched-exponential decay for exponentially decaying interactions. The covariance theorem assumes Gaussian structure and applies to an output covariance regardless of whether its logarithm gives a finite-range Gibbs Hamiltonian. Its length bound uses the gap in the occupation spectrum.
+
+## Demko
+
+Stephen Demko, William F. Moss and Philip W. Smith, **Decay rates for inverses of band matrices**, *Mathematics of Computation* **43**, 491–499 (1984), [doi:10.1090/S0025-5718-1984-0758197-9](https://doi.org/10.1090/S0025-5718-1984-0758197-9).
+
+The paper controls spatial inverse decay by spectral information, with an attained rate for certain positive banded matrices. The square-root spectral dependence in the present result is consistent with that classical bound. To turn spatial inverse decay into a CMI bound, the project identifies the particular inverse blocks and integrates their bounds uniformly over the entropy parameter and the conditioning region.
 
 ## NZH
 

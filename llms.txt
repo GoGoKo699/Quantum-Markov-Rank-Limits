@@ -1,6 +1,6 @@
 # Quantum Markov Rank Limits
 
-An explicit separation between full-rank finite marginals and stability of quantum Markov length under weak strictly local noise.
+An explicit separation between locally faithful marginals and stability of quantum Markov length under weak local noise, with a sharp stability criterion at positive Gaussian occupation margin.
 
 ## Scientific route
 
@@ -11,7 +11,8 @@ An explicit separation between full-rank finite marginals and stability of quant
 - science/instability-theorem.md: exact theorem, inherited scalar entropy expansion, one-sided coefficient, fully shielded coefficient, normalization, and order of limits.
 - science/spin-realization.md: explicit local Pauli gates, tracial-auxiliary embedding, spin faithfulness, mixed input, and direct spin shielding argument.
 - science/continuous-time.md: balanced Lindblad generator, damping normalization, faithfulness, and algebraic coefficients.
-- science/interpretation.md: local rank versus near-pure modes, resource accounting, thermal comparison, and limits of the conclusion.
+- science/interpretation.md: local rank versus near-pure modes, thermal comparison, and limits of the conclusion.
+- science/occupation-margin.md: uniform occupation gap, exponential CMI from compressed resolvents, stability under local Gaussian noise, correlated thermal SSH example, and exact cutoff in a locally preparable comparison chain.
 
 ## Learning route
 
@@ -26,9 +27,10 @@ An explicit separation between full-rank finite marginals and stability of quant
 - verification/README.md: executable commands, environment, checks, and what computation cannot prove.
 - verification/requirements.txt: pinned numerical dependencies.
 - code/reproduce.py: covariance checks and finite-size entropy reproduction.
+- code/verify_occupation_margin.py: compressed log-determinant identities, local preparation, and exact crossover checks.
 - data/README.md: data conventions, representative values, numerical limitations, and Fourier-convention equivalence.
 - data/results.json: completed finite-size calculations and recorded residuals.
 
 ## Essential distinctions
 
-The fermionic input is pure and gapped; the ordinary-spin input is globally mixed. Every finite reduction is faithful, but there is no uniform occupation margin as region size grows. The physical finite-depth noise stays nearest neighbor; the analytical dressing is exponentially local. The scalar entropy asymptotic and noise mechanism are inherited from Newsom–Levin, and the auxiliary spin embedding follows Negari–Zou–Hsieh. The project does not claim generic-noise or positive-temperature Gibbs-state instability. Entropies are in nats, and thermodynamic limits precede large-region asymptotics.
+The fermionic input is pure and gapped; the ordinary-spin input is globally mixed. Every finite reduction is faithful, but there is no uniform occupation margin as region size grows. The physical finite-depth noise stays nearest neighbor; the analytical dressing is exponentially local. The scalar entropy asymptotic and noise mechanism are inherited from Newsom–Levin, and the auxiliary spin embedding follows Negari–Zou–Hsieh. The finite-temperature SSH output has a uniform occupation margin and finite Markov length. The exact margin crossover is for the separate tridiagonal Gaussian model. Entropies are in nats, and thermodynamic limits precede large-region asymptotics.
