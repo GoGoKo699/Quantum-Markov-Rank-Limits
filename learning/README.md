@@ -1,6 +1,6 @@
 # Learning route from Wilde to the local-rank question
 
-The organizing question is whether full rank of every finite local density matrix is enough to preserve finite quantum Markov length under weak local noise. The project constructs a counterexample with a pure, gapped fermionic input, faithful finite reductions before and after the noise, and an inverse-square conditional-mutual-information tail after two layers of weak unital gates.
+The organizing question is whether full rank of every finite local density matrix is enough to preserve finite quantum Markov length under weak local noise. The project constructs a counterexample with a pure, gapped fermionic input, faithful finite reductions before and after the noise, and an inverse-square conditional-mutual-information tail after two layers of weak unital gates. The positive-margin result explains how exponential decay returns and gives the sharp dependence of its length on the margin.
 
 The learning material connects this statement to finite-dimensional quantum information, then identifies the additional Gaussian, spatial and thermodynamic arguments that establish it.
 
@@ -34,7 +34,7 @@ The author's [public draft, *From Classical to Quantum Shannon Theory*](https://
 | Entropy continuity | §11.10 | 339 |
 | Recovery and its relation to conditional information | §§12.1, 12.3 | 347, 353 |
 
-These pointers describe the parts of Wilde used as foundations. The project does not require the book's channel-coding development to state its central question. The Gaussian representation, occupied-band construction, compact-support obstruction, exponentially local dressing and scalar interval-entropy asymptotic are supplied by the scientific notes and their research citations.
+These pointers describe the parts of Wilde used as foundations. The project does not require the book's channel-coding development to state its central question. The Gaussian representation, occupied-band construction, compact-support obstruction, exponentially local dressing scalar interval-entropy asymptotic, and compressed-resolvent method are supplied by the scientific notes and their research citations.
 
 ## How the map connects to the bridge
 
@@ -46,7 +46,7 @@ These pointers describe the parts of Wilde used as foundations. The project does
 | [M15–M20](milestones.md#m15-the-concrete-gapped-input-and-its-two-spatial-scales) | Concrete Hamiltonian, input/output rank, noise and compatible dressing | [Input proof mechanism](bridge.md#6-from-density-matrices-to-a-locally-faithful-gapped-input) and [dressing identity](bridge.md#7-the-dressing-identity-and-its-locality-content) |
 | [M21–M23](milestones.md#m21-the-inherited-dark-mode-and-algebraic-interval-entropy) | Imported scalar asymptotic, CMI transfer and the shielded theorem | [Entropy correction and CMI](bridge.md#8-the-entropy-correction-that-survives-in-cmi) |
 | [M24–M27](milestones.md#m24-lifting-the-local-gates-to-ordinary-spins) | Ordinary-spin and continuous-time realizations | [Realizations and scope](bridge.md#10-connecting-the-realizations-and-the-scope) |
-| [M28–M30](milestones.md#m28-qualitative-rank-versus-a-uniform-occupation-margin) | Spectral margins, assumptions and final synthesis | [Spectrum distinction](bridge.md#3-a-worked-spectrum-full-rank-without-a-uniform-margin) and [final connection](bridge.md#10-connecting-the-realizations-and-the-scope) |
+| [M28–M30](milestones.md#m28-qualitative-rank-versus-a-uniform-occupation-margin) | Spectral margins, the compressed-resolvent bound and the exact crossover | [Spectrum distinction](bridge.md#3-a-worked-spectrum-full-rank-without-a-uniform-margin) and [decay at positive margin](bridge.md#11-from-an-occupation-margin-to-an-exponential-tail) |
 
 ## Conventions that carry through the account
 

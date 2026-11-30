@@ -101,7 +101,7 @@ C_{\beta,\epsilon}(k)
 \left(C_\beta(k)-\frac{I}{2}\right).
 ```
 
-Because $`0\leq M(k)M(k)^\dagger\leq I`$, the output obeys the same occupation margin $`\delta_\beta`$. In this comparison, the covariance-edge singularity used in the zero-temperature construction disappears. This algebraic observation is distinct from a general Markov-length stability theorem for finite-temperature Gibbs states.
+Because $`0\leq M(k)M(k)^\dagger\leq I`$, the output obeys the same occupation margin $`\delta_\beta`$. The [occupation-margin theorem](occupation-margin.md) applies directly to this output. Its CMI decays exponentially at every fixed finite inverse temperature. The same theorem gives a sharp length dependence on the occupation margin across local Gaussian covariances, with an exact crossover in a different nearest-neighbor state.
 
 ## Consequence for stability statements
 
@@ -114,7 +114,7 @@ The result leaves several hypotheses distinct:
 | Every finite-region density matrix is strictly positive | Holds before and after noise |
 | Initial finite Markov length | Holds |
 | Finite correlation length for ordinary observables | Holds |
-| Uniform occupation margin away from zero and one | Fails in the zero-temperature construction |
+| Uniform occupation margin away from zero and one | Fails in the zero-temperature construction and holds in the finite-temperature comparison |
 | Product input on physical sites | Fails |
 | Generic noise with an open parameter neighborhood | Not asserted; a dark mode is retained |
 | Positive-temperature Gibbs-state instability | Not established |
