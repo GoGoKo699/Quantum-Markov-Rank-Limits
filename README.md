@@ -38,9 +38,9 @@ All entropies are in nats. The thermodynamic limit is taken before the large-reg
 
 ## What restores exponential decay
 
-For an exponentially local fermionic Gaussian covariance with occupation spectrum in $§[\delta,1-\delta]§$, the [occupation-margin theorem](science/occupation-margin.md) gives a CMI bound for arbitrary disjoint regions, with a prefactor independent of the buffer size. The same two-layer unital circuit preserves the margin of the correlated finite-temperature SSH input, so its output has finite Markov length at every fixed positive temperature.
+For an exponentially local fermionic Gaussian covariance with occupation spectrum in $`[\delta,1-\delta]`$, the [occupation-margin theorem](science/occupation-margin.md) gives a CMI bound for arbitrary disjoint regions, with a prefactor independent of the buffer size. The same two-layer unital circuit preserves the margin of the correlated finite-temperature SSH input, so its output has finite Markov length at every fixed positive temperature.
 
-A locally preparable nearest-neighbor Gaussian chain attains the $§\delta^{-1/2}§$ order of the length bound. In the same five-block geometry, its cutoff occurs when the buffer length is of order $§\delta^{-1/2}§$. The exact crossover follows from a determinant recurrence and tracks both the algebraic coefficient at zero margin and the exponential rate at positive margin.
+A locally preparable nearest-neighbor Gaussian chain attains the $`\delta^{-1/2}`$ order of the length bound. In the same five-block geometry, its cutoff occurs when the buffer length is of order $`\delta^{-1/2}`$. The exact crossover follows from a determinant recurrence and tracks both the algebraic coefficient at zero margin and the exponential rate at positive margin.
 
 ## Why the construction works
 

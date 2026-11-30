@@ -36,9 +36,9 @@ The Fourier grid contains 32,768 points. The largest dense matrices are $`1152\t
 
 Run the dedicated verifier from the repository root:
 
-§§§bash
+```bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python code/verify_occupation_margin.py
-§§§
+```
 
 The verifier compares the full five-block covariance entropy, the finite-interval spectra, and the exact determinant integral on five cases. It checks the local preparation against its target covariance and the complementary-minor identity against a direct log-determinant calculation. For the latter check it uses a complex Hermitian local covariance with disconnected endpoint regions and three choices of buffer, including an empty one. It also tests the weighted resolvent estimate and evaluates the fixed-margin and joint scaling formulas at finite length. These checks reproduce the distinctions between the exact determinant identity, its limiting forms, and the general locality inequality.
 
